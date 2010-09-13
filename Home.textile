@@ -1,3 +1,7 @@
+
+h1.rpmconf
+Tool to handle rpmnew and rpmsave files
+
 What it does:
 - run "rpmconf --help" and you will see :)
 - it search all config file of all installed packages and check if file with .rpmsave or .rpmnew exists.
