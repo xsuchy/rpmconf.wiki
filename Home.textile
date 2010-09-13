@@ -1,5 +1,5 @@
+h1. rpmconf
 
-h1.rpmconf
 Tool to handle rpmnew and rpmsave files
 
 What it does:
