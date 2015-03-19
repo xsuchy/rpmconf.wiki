@@ -4,7 +4,7 @@ Tool to handle rpmnew and rpmsave files
 
 What it does:
 - run "rpmconf --help" and you will see :)
-- it search all config file of all installed packages and check if file with .rpmsave or .rpmnew exists.
+- it searches all config file of all installed packages and check if file with .rpmsave or .rpmnew exists.
 - It allows you to see diff of this file against current file and can do merge.
 - It allows you to keep current version or the other one (rpmsave or rpmnew one).
 - it deletes .rpmsave and .rpmnew files which are identical to current file
